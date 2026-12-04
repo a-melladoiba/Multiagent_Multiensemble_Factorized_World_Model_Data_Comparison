@@ -1,5 +1,7 @@
 # Multiagent Multiensemble Factorized World Model Data Comparison
 
+[![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.24833779.svg)](https://doi.org/10.5281/zenodo.24833779)
+
 This repository contains experimental results associated with the paper **“Factorized Ensemble World Models with Multi-Agent Consensus for Model-Based Reinforcement Learning,”** submitted to *IEEE Access* and currently under review.
 
 The paper studies the proposed factorized ensemble world-model and multi-agent consensus method alongside DreamerV3 across four environments: CartPole, Reacher, UR-5 reaching, and Smart Home climate control. The files here are the experiment data used for those comparisons; this repository does not include the training code or the manuscript. The paper's claims and results have not been independently validated by this repository.
