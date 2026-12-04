@@ -21,6 +21,10 @@ data/
 
 The environments are `cartpole`, `reacher`, `ur5`, and `smart_home`. Each method/environment combination contains 50 runs or seeds (numbered 0–49).
 
+## Data license
+
+The datasets in `data/` are available for research and other non-commercial purposes under the [Creative Commons Attribution-NonCommercial 4.0 International License](LICENSE-DATA.md). This license applies to the data only, not to software or other materials. Check the license file for its scope and terms.
+
 ### Multiagent Multiensemble
 
 Each CSV is one run. Its columns are:
