@@ -1,4 +1,4 @@
-# Multiagent_Multiensemble_Factorized_World_Model_Data_Comparison
+# Multiagent Multiensemble Factorized World Model Data Comparison
 
 This repository contains experimental results associated with the paper **“Factorized Ensemble World Models with Multi-Agent Consensus for Model-Based Reinforcement Learning,”** submitted to *IEEE Access* and currently under review.
 
